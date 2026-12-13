@@ -1,12 +1,12 @@
 {
-  "token": "eyJwcm9ncmFtIjoiTWF0amFyaSIsImtpbmQiOiJVUERBVEUiLCJ2ZXJzaW9uIjoiMS40LjEwIiwiZmlsZV9uYW1lIjoiTWF0amFyaS1TZXR1cC0xLjQuMTAuZXhlIiwic2hhMjU2IjoiY2Y0YTZhMDg0NzhiOWZmNjQ5NzBlMDQ5ZDhkYmIyNDQzYTRmNzRkMWRiZDI4ZmZhZjc1ZGZmZDFlOWE0YzRlOSIsInNpemUiOjExNTg1NTMyMiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL21haGZvdWRoYTA5MS9tYXRqYXJpLXJlbGVhc2VzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjQuMTAvTWF0amFyaS1TZXR1cC0xLjQuMTAuZXhlIiwibm90ZXMiOiLYqtit2LPZitmG2KfYqiDYrNiv2YrYr9ipIiwicHVibGlzaGVkX2F0IjoiMjAyNi0xMS0xMVQyMDowNjozNS4xNTVaIn0.JMhVllt-ZFRL8MqBXebJprKw6sCdafCSnlj98e6E0xy89x4yQCwdxvZPda-D4rx5rGOVfVX2XvqWnUboNNEtAw",
+  "token": "eyJwcm9ncmFtIjoiTWF0amFyaSIsImtpbmQiOiJVUERBVEUiLCJ2ZXJzaW9uIjoiMS42LjAiLCJmaWxlX25hbWUiOiJNYXRqYXJpLVNldHVwLTEuNi4wLmV4ZSIsInNoYTI1NiI6IjU4MzM4OWJhY2NjNjkzZGMwNDMyZGI0NTBiMmQxYjMwNWY3NGJmYTU5ZDAxNzQ0NGRhODQwZTM2N2U4YTk3NDciLCJzaXplIjoxMTU4ODYwMzMsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9tYWhmb3VkaGEwOTEvbWF0amFyaS1yZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92MS42LjAvTWF0amFyaS1TZXR1cC0xLjYuMC5leGUiLCJub3RlcyI6ItmF2YrYstin2Kog2KzYr9mK2K_YqSDZgtmI2YrYqSIsInB1Ymxpc2hlZF9hdCI6IjIwMjYtMTItMTNUMDA6NDI6MTkuMzk0WiJ9.UJ4ssZw2bYgr1lbwOWiVLAVPHberg4R752TstnXbfCZsrssKTGm2xX20NxZCCe5cBaUlCpMktFNSURxEaLprCg",
   "program": "Matjari",
   "kind": "UPDATE",
-  "version": "1.4.10",
-  "file_name": "Matjari-Setup-1.4.10.exe",
-  "sha256": "cf4a6a08478b9ff64970e049d8dbb2443a4f74d1dbd28ffaf75dffd1e9a4c4e9",
-  "size": 115855322,
-  "url": "https://github.com/mahfoudha091/matjari-releases/releases/download/v1.4.10/Matjari-Setup-1.4.10.exe",
-  "notes": "تحسينات جديدة",
-  "published_at": "2026-11-11T20:06:35.155Z"
+  "version": "1.6.0",
+  "file_name": "Matjari-Setup-1.6.0.exe",
+  "sha256": "583389baccc693dc0432db450b2d1b305f74bfa59d017444da840e367e8a9747",
+  "size": 115886033,
+  "url": "https://github.com/mahfoudha091/matjari-releases/releases/download/v1.6.0/Matjari-Setup-1.6.0.exe",
+  "notes": "ميزات جديدة قوية",
+  "published_at": "2026-12-13T00:42:19.394Z"
 }
